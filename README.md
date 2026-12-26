@@ -2,8 +2,6 @@
 
 Fine-tunes a small open language model to write one-paragraph summaries of Telugu news, on a single 8 GB GPU.
 
-**Made by me, Sathwik Guntakala.**
-
 ## Why this project
 
 Most small models handle English far better than Telugu. This project measures how much QLoRA fine-tuning can close that gap on one concrete task, and compares the result with a baseline that is hard to beat for news: the article's own first sentence.
@@ -97,6 +95,10 @@ The tests need no downloads. They build a tiny random model, train it on toy Tel
 - Trained on BBC news style, so other kinds of text may work poorly.
 - The number check catches only one kind of mistake. Read a summary against its article before relying on it.
 - Long articles are cut, so facts near the end can be missed.
+
+## Author
+
+Made by **Sathwik Guntakala**. [GitHub](https://github.com/sathwikguntakala) · [LinkedIn](https://www.linkedin.com/in/sathwik-guntakala-226213411) · [Portfolio](https://sathwik-guntakala.netlify.app/)
 
 ## License
 
