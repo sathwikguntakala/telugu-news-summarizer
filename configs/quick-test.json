@@ -1,0 +1,29 @@
+{
+  "base_model": "sarvamai/sarvam-1",
+  "four_bit": true,
+  "gradient_checkpointing": true,
+  "seed": 42,
+  "max_prompt": 896,
+  "max_summary": 128,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "epochs": 1,
+  "lr": 0.0002,
+  "batch_size": 2,
+  "grad_accum": 8,
+  "warmup_steps": 5,
+  "logging_steps": 5,
+  "eval_steps": 20,
+  "max_val": 50,
+  "max_train": 400
+}

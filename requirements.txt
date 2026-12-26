@@ -1,0 +1,10 @@
+torch>=2.4
+transformers>=5.0,<6
+peft>=0.18
+accelerate>=1.1
+bitsandbytes>=0.45
+huggingface_hub>=1.0
+pandas
+pyarrow
+sacrebleu>=2.4
+sentencepiece
